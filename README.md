@@ -21,7 +21,9 @@ cat << 'EOF' > README.md
 ## 📸 Project Preview
 
 <div align="center">
-  <img width="1907" height="987" alt="image" src="https://github.com/user-attachments/assets/23d6be56-0b85-4f79-a87d-04069ec6fc26" />
+  <img width="1901" height="1198" alt="image" src="https://github.com/user-attachments/assets/8c0e59c6-02e5-4172-b9ae-09b506f7bf4f" />
+  
+
 </div>
 
 ---
